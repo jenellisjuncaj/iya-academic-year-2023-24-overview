@@ -1,7 +1,142 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T05:55:47.781Z",
+  "generatedAt": "2026-12-02T13:10:04.136Z",
   "terms": {
+    "summer": {
+      "rows": [
+        {
+          "id": "20242:10277",
+          "section": "10277",
+          "prefix": "ACAD",
+          "number": "419",
+          "title": "Professional Internship",
+          "enrolled": 0,
+          "capacity": 10,
+          "credits": null
+        },
+        {
+          "id": "20242:10276",
+          "section": "10276",
+          "prefix": "ACAD",
+          "number": "419",
+          "title": "Professional Internship",
+          "enrolled": 0,
+          "capacity": 10,
+          "credits": null
+        },
+        {
+          "id": "20242:34062",
+          "section": "34062",
+          "prefix": "IDSN",
+          "number": "515",
+          "title": "Professional Practices Residential",
+          "enrolled": 22,
+          "capacity": 30,
+          "credits": 2
+        },
+        {
+          "id": "20242:34077",
+          "section": "34077",
+          "prefix": "IDSN",
+          "number": "523",
+          "title": "User Experience Design",
+          "enrolled": 20,
+          "capacity": 25,
+          "credits": 4
+        },
+        {
+          "id": "20242:34083",
+          "section": "34083",
+          "prefix": "IDSN",
+          "number": "525",
+          "title": "Business Essentials",
+          "enrolled": 10,
+          "capacity": 25,
+          "credits": 3
+        },
+        {
+          "id": "20242:34085",
+          "section": "34085",
+          "prefix": "IDSN",
+          "number": "528",
+          "title": "Using Intellectual Property Laws to Protect Your Products and Ideas                              ",
+          "enrolled": 7,
+          "capacity": 25,
+          "credits": 2
+        },
+        {
+          "id": "20242:34091",
+          "section": "34091",
+          "prefix": "IDSN",
+          "number": "529",
+          "title": "Marketing Strategy for Startups",
+          "enrolled": 21,
+          "capacity": 25,
+          "credits": 3
+        },
+        {
+          "id": "20242:34113",
+          "section": "34113",
+          "prefix": "IDSN",
+          "number": "545",
+          "title": "Integrative Project",
+          "enrolled": 8,
+          "capacity": 25,
+          "credits": 3
+        },
+        {
+          "id": "20242:34116",
+          "section": "34116",
+          "prefix": "IDSN",
+          "number": "546",
+          "title": "Integrative Studio",
+          "enrolled": 6,
+          "capacity": 25,
+          "credits": 2
+        },
+        {
+          "id": "20242:34142",
+          "section": "34142",
+          "prefix": "IDSN",
+          "number": "560",
+          "title": "Narrative and Storytelling",
+          "enrolled": 9,
+          "capacity": 25,
+          "credits": 4
+        },
+        {
+          "id": "20242:34172",
+          "section": "34172",
+          "prefix": "IDSN",
+          "number": "590",
+          "title": "Directed Research",
+          "enrolled": 1,
+          "capacity": 5,
+          "credits": null
+        }
+      ],
+      "totals": {
+        "enrollment": 104,
+        "capacity": 230,
+        "available": 126,
+        "sections": 11,
+        "sch": 303,
+        "omittedSections": 3,
+        "omittedEnrollment": 1
+      },
+      "excluded": [
+        {
+          "section": "34123",
+          "reason": "Cancelled"
+        }
+      ],
+      "code": 20242,
+      "label": "Summer 2024",
+      "url": "https://classes.usc.edu/term/20242/catalogue/school",
+      "snapshotAt": "2026-12-02T13:10:02.543Z",
+      "snapshot": "12/2/2026, 5:10:02 AM PST",
+      "error": null
+    },
     "fall": {
       "rows": [
         {
@@ -538,143 +673,8 @@
       "code": 20233,
       "label": "Fall 2023",
       "url": "https://classes.usc.edu/term/20233/catalogue/school",
-      "snapshotAt": "2026-12-01T05:55:45.885Z",
-      "snapshot": "11/30/2026, 9:55:45 PM PST",
-      "error": null
-    },
-    "summer": {
-      "rows": [
-        {
-          "id": "20242:10277",
-          "section": "10277",
-          "prefix": "ACAD",
-          "number": "419",
-          "title": "Professional Internship",
-          "enrolled": 0,
-          "capacity": 10,
-          "credits": null
-        },
-        {
-          "id": "20242:10276",
-          "section": "10276",
-          "prefix": "ACAD",
-          "number": "419",
-          "title": "Professional Internship",
-          "enrolled": 0,
-          "capacity": 10,
-          "credits": null
-        },
-        {
-          "id": "20242:34062",
-          "section": "34062",
-          "prefix": "IDSN",
-          "number": "515",
-          "title": "Professional Practices Residential",
-          "enrolled": 22,
-          "capacity": 30,
-          "credits": 2
-        },
-        {
-          "id": "20242:34077",
-          "section": "34077",
-          "prefix": "IDSN",
-          "number": "523",
-          "title": "User Experience Design",
-          "enrolled": 20,
-          "capacity": 25,
-          "credits": 4
-        },
-        {
-          "id": "20242:34083",
-          "section": "34083",
-          "prefix": "IDSN",
-          "number": "525",
-          "title": "Business Essentials",
-          "enrolled": 10,
-          "capacity": 25,
-          "credits": 3
-        },
-        {
-          "id": "20242:34085",
-          "section": "34085",
-          "prefix": "IDSN",
-          "number": "528",
-          "title": "Using Intellectual Property Laws to Protect Your Products and Ideas                              ",
-          "enrolled": 7,
-          "capacity": 25,
-          "credits": 2
-        },
-        {
-          "id": "20242:34091",
-          "section": "34091",
-          "prefix": "IDSN",
-          "number": "529",
-          "title": "Marketing Strategy for Startups",
-          "enrolled": 21,
-          "capacity": 25,
-          "credits": 3
-        },
-        {
-          "id": "20242:34113",
-          "section": "34113",
-          "prefix": "IDSN",
-          "number": "545",
-          "title": "Integrative Project",
-          "enrolled": 8,
-          "capacity": 25,
-          "credits": 3
-        },
-        {
-          "id": "20242:34116",
-          "section": "34116",
-          "prefix": "IDSN",
-          "number": "546",
-          "title": "Integrative Studio",
-          "enrolled": 6,
-          "capacity": 25,
-          "credits": 2
-        },
-        {
-          "id": "20242:34142",
-          "section": "34142",
-          "prefix": "IDSN",
-          "number": "560",
-          "title": "Narrative and Storytelling",
-          "enrolled": 9,
-          "capacity": 25,
-          "credits": 4
-        },
-        {
-          "id": "20242:34172",
-          "section": "34172",
-          "prefix": "IDSN",
-          "number": "590",
-          "title": "Directed Research",
-          "enrolled": 1,
-          "capacity": 5,
-          "credits": null
-        }
-      ],
-      "totals": {
-        "enrollment": 104,
-        "capacity": 230,
-        "available": 126,
-        "sections": 11,
-        "sch": 303,
-        "omittedSections": 3,
-        "omittedEnrollment": 1
-      },
-      "excluded": [
-        {
-          "section": "34123",
-          "reason": "Cancelled"
-        }
-      ],
-      "code": 20242,
-      "label": "Summer 2024",
-      "url": "https://classes.usc.edu/term/20242/catalogue/school",
-      "snapshotAt": "2026-12-01T05:55:47.580Z",
-      "snapshot": "11/30/2026, 9:55:47 PM PST",
+      "snapshotAt": "2026-12-02T13:10:03.256Z",
+      "snapshot": "12/2/2026, 5:10:03 AM PST",
       "error": null
     },
     "spring": {
@@ -1293,8 +1293,8 @@
       "code": 20241,
       "label": "Spring 2024",
       "url": "https://classes.usc.edu/term/20241/catalogue/school",
-      "snapshotAt": "2026-12-01T05:55:47.781Z",
-      "snapshot": "11/30/2026, 9:55:47 PM PST",
+      "snapshotAt": "2026-12-02T13:10:04.135Z",
+      "snapshot": "12/2/2026, 5:10:04 AM PST",
       "error": null
     }
   }
