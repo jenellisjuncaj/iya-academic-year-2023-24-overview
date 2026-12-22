@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T22:40:38.948Z",
+  "generatedAt": "2026-12-22T20:54:26.473Z",
   "terms": {
     "summer": {
       "rows": [
@@ -133,8 +133,8 @@
       "code": 20242,
       "label": "Summer 2024",
       "url": "https://classes.usc.edu/term/20242/catalogue/school",
-      "snapshotAt": "2026-12-21T22:40:32.724Z",
-      "snapshot": "12/21/2026, 2:40:32 PM PST",
+      "snapshotAt": "2026-12-22T20:54:18.811Z",
+      "snapshot": "12/22/2026, 12:54:18 PM PST",
       "error": null
     },
     "spring": {
@@ -753,8 +753,8 @@
       "code": 20241,
       "label": "Spring 2024",
       "url": "https://classes.usc.edu/term/20241/catalogue/school",
-      "snapshotAt": "2026-12-21T22:40:38.879Z",
-      "snapshot": "12/21/2026, 2:40:38 PM PST",
+      "snapshotAt": "2026-12-22T20:54:23.731Z",
+      "snapshot": "12/22/2026, 12:54:23 PM PST",
       "error": null
     },
     "fall": {
@@ -1293,8 +1293,8 @@
       "code": 20233,
       "label": "Fall 2023",
       "url": "https://classes.usc.edu/term/20233/catalogue/school",
-      "snapshotAt": "2026-12-21T22:40:38.947Z",
-      "snapshot": "12/21/2026, 2:40:38 PM PST",
+      "snapshotAt": "2026-12-22T20:54:26.473Z",
+      "snapshot": "12/22/2026, 12:54:26 PM PST",
       "error": null
     }
   }
